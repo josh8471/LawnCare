@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Medina's Lawn Care | Professional Landscaping Services</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Work+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#012d1d",
+                    "inverse-on-surface": "#ebf2f4",
+                    "tertiary-container": "#2a4131",
+                    "on-tertiary-fixed": "#092012",
+                    "on-primary-fixed-variant": "#274e3d",
+                    "on-secondary-fixed-variant": "#005235",
+                    "secondary-container": "#92f7c3",
+                    "surface-container-low": "#eef5f7",
+                    "on-tertiary-fixed-variant": "#354c3b",
+                    "inverse-primary": "#a5d0b9",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#161d1f",
+                    "secondary-fixed-dim": "#75daa8",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#00734d",
+                    "surface-container-highest": "#dde4e6",
+                    "on-secondary-fixed": "#002113",
+                    "on-primary-container": "#86af99",
+                    "surface-variant": "#dde4e6",
+                    "on-tertiary-container": "#93ad98",
+                    "primary-container": "#1b4332",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-container": "#e8eff1",
+                    "background": "#f4fafd",
+                    "inverse-surface": "#2b3234",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f4fafd",
+                    "primary-fixed": "#c1ecd4",
+                    "surface": "#f4fafd",
+                    "tertiary-fixed": "#cee9d3",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#3f6653",
+                    "on-surface-variant": "#414844",
+                    "tertiary": "#152b1c",
+                    "on-background": "#161d1f",
+                    "outline": "#717973",
+                    "surface-dim": "#d4dbdd",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#92f7c3",
+                    "secondary": "#006c48",
+                    "primary-fixed-dim": "#a5d0b9",
+                    "on-primary-fixed": "#002114",
+                    "tertiary-fixed-dim": "#b3cdb7",
+                    "surface-container-high": "#e2e9ec",
+                    "outline-variant": "#c1c8c2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1200px",
+                    "margin-desktop": "48px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Montserrat"],
+                    "label-md": ["Work Sans"],
+                    "body-lg": ["Work Sans"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Work Sans"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(1, 45, 29, 0.7), rgba(1, 45, 29, 0.3)), url('https://images.unsplash.com/photo-1592150621744-aca64f48394a?q=80&w=2082&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="bg-background dark:bg-primary border-b border-outline-variant dark:border-primary-container shadow-sm dark:shadow-none docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto flex-wrap md:flex-nowrap">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">
+                Medina's Lawn Care
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim font-bold border-b-2 border-secondary hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Services</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Gallery</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Why Choose Us</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Testimonials</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label-md text-label-md font-bold hover:bg-secondary transition-all active:scale-95">
+                Schedule Free Estimate
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative hero-gradient h-[600px] flex items-center" data-alt="A cinematic wide shot of a professionally maintained estate lawn at sunrise, featuring a sleek modern commercial zero-turn mower in the foreground. The grass is vibrant emerald green with crisp, alternating mowing stripes. The lighting is warm and golden, casting long soft shadows across the manicured turf. The overall atmosphere is pristine, professional, and reflects the premium 'Verdant Precision' design aesthetic with deep greens and clean natural textures.">
+<div class="max-w-container-max mx-auto px-margin-desktop w-full">
+<div class="max-w-2xl bg-primary/40 backdrop-blur-md p-10 rounded-xl border border-white/10">
+<p class="text-secondary-fixed font-label-md text-label-md uppercase tracking-widest mb-4">Quality Care. Beautiful Results.</p>
+<h1 class="font-display-lg text-display-lg text-white mb-6">A Yard You'll Be Proud Of!</h1>
+<p class="text-inverse-on-surface font-body-lg text-body-lg mb-8">We take pride in every detail so you can enjoy a clean, healthy, and beautiful lawn all year long. Local service you can trust.</p>
+<div class="flex gap-4 flex-wrap">
+<button class="bg-secondary-fixed text-on-secondary-fixed px-8 py-4 rounded-lg font-headline-md text-headline-md hover:bg-white transition-all active:scale-95 shadow-lg">
+                        Schedule Free Estimate
+                    </button>
+<a class="flex items-center gap-2 border-2 border-white text-white px-8 py-4 rounded-lg font-headline-md text-headline-md hover:bg-white/10 transition-all" href="tel:9512548897">
+<span class="material-symbols-outlined">call</span>
+                        951-254-8897
+                    </a>
+</div>
+</div>
+</div>
+</header>
+<!-- Trust Bar -->
+<section class="bg-primary py-8 text-on-primary">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-wrap justify-center md:justify-between items-center gap-8">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<div>
+<p class="font-label-md text-label-md font-bold uppercase tracking-tight">Fully Insured &amp; Reliable</p>
+<p class="text-on-primary-container text-sm">Professional coverage for your peace of mind</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl" style="font-variation-settings: 'FILL' 1;">handshake</span>
+<div>
+<p class="font-label-md text-label-md font-bold uppercase tracking-tight">Local &amp; Trusted</p>
+<p class="text-on-primary-container text-sm">Serving our community for years</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl" style="font-variation-settings: 'FILL' 1;">eco</span>
+<div>
+<p class="font-label-md text-label-md font-bold uppercase tracking-tight">Care For Your Yard</p>
+<p class="text-on-primary-container text-sm">Meticulous attention like it's our own</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="mb-16 text-center max-w-2xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Our Professional Services</h2>
+<div class="h-1.5 w-24 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="bg-white p-8 rounded-xl border border-surface-container-highest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="w-16 h-16 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl">grass</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Lawn Maintenance</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-4">Mowing, edging, trimming &amp; blowing. We ensure your lawn looks sharp and tidy every single visit.</p>
+</div>
+<!-- Service 2 -->
+<div class="bg-white p-8 rounded-xl border border-surface-container-highest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="w-16 h-16 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl">cleaning_services</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Yard Cleanups</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-4">Seasonal cleanups, leaf removal, debris removal &amp; more. Refresh your outdoor space instantly.</p>
+</div>
+<!-- Service 3 -->
+<div class="bg-white p-8 rounded-xl border border-surface-container-highest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="w-16 h-16 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl">park</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Hedge &amp; Bush Trimming</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-4">Precision shaping to keep your shrubs and hedges neat, healthy, and aesthetically pleasing.</p>
+</div>
+<!-- Service 4 -->
+<div class="bg-white p-8 rounded-xl border border-surface-container-highest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="w-16 h-16 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl">pest_control_rodent</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Weed Control</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-4">Targeted treatments to keep invasive weeds away and maintain your lawn's uniform appearance.</p>
+</div>
+<!-- Service 5 -->
+<div class="bg-white p-8 rounded-xl border border-surface-container-highest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="w-16 h-16 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl">compost</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Fertilization</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-4">Deep nourishment for a thick, vibrant green look that makes your yard the envy of the neighborhood.</p>
+</div>
+<!-- CTA Card -->
+<div class="bg-primary text-on-primary p-8 rounded-xl flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-5xl text-secondary-fixed mb-4">calendar_month</span>
+<h3 class="font-headline-md text-headline-md mb-4">Ready to Transform Your Yard?</h3>
+<button class="bg-secondary text-white w-full py-4 rounded-lg font-label-md text-label-md font-bold hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all">
+                        Get Started Now
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-24 bg-tertiary text-on-tertiary">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl h-[500px]" data-alt="A close-up high-resolution photograph of a lawn care professional's hands adjusting the blade height of a high-end mower on a sunlit afternoon. The focus is sharp on the equipment's heavy-duty textures and the professional's focused demeanor. The background is a beautifully blurred green landscape, emphasizing meticulous care and attention to detail. The color palette features deep forest greens and highlights of polished steel.">
+<img alt="Quality Work" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtZDE1X5S_vYAOQZX0avzJ8DiMETZw_0_R70VeWC2q5fIgoam_Yd4xUYa9jRKidjgQd345LVPZgQf_W57AE9EnZSbtrB_eF7_JY2iPrDDNJSV3EIBhG-RAPEM1zA8B8tXwNv0TVo4m41ARbo-eFDOF6ufN1OEDLYTztTkunEA-dU9C-WmeXcgT-fQ2F3gn4mYZD4SxnqACgJ80dLcJaAZdQOTQVf4kV-UbrFws6z_Upr2uNDFZuMf5CfEAF0eC9zqg9bPQba7qmJQ"/>
+<div class="absolute inset-0 bg-primary/20"></div>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-8">Why Choose Medina's Lawn Care?</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl">check_circle</span>
+<div>
+<p class="font-headline-md text-headline-md">Reliable &amp; On Time</p>
+<p class="text-on-tertiary-container mt-1">We respect your schedule and show up when we say we will. No exceptions.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl">check_circle</span>
+<div>
+<p class="font-headline-md text-headline-md">Affordable Pricing</p>
+<p class="text-on-tertiary-container mt-1">Premium service doesn't have to mean premium prices. Competitive rates for every neighbor.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl">check_circle</span>
+<div>
+<p class="font-headline-md text-headline-md">Attention to Detail</p>
+<p class="text-on-tertiary-container mt-1">From crisp edging to spotless driveways, we don't leave until it's perfect.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl">check_circle</span>
+<div>
+<p class="font-headline-md text-headline-md">100% Satisfaction Guaranteed</p>
+<p class="text-on-tertiary-container mt-1">We take pride in our work. If you're not happy, we'll make it right.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Estimate Form Section -->
+<section class="py-24 bg-surface-container">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="bg-white rounded-3xl overflow-hidden shadow-xl flex flex-col md:flex-row">
+<div class="md:w-1/2 p-12 lg:p-20 bg-primary text-on-primary">
+<h2 class="font-display-lg text-display-lg mb-6">Let's Get Your Lawn Ready for the Season.</h2>
+<p class="text-on-primary-container text-body-lg font-body-lg mb-12">Contact us today for a completely free, no-obligation estimate for your residential or commercial property.</p>
+<div class="flex items-center gap-6 mb-8">
+<div class="w-14 h-14 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="text-sm uppercase tracking-widest text-on-primary-container">Call or Text</p>
+<p class="font-headline-md text-headline-md">951-254-8897</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-14 h-14 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-sm uppercase tracking-widest text-on-primary-container">Serving</p>
+<p class="font-headline-md text-headline-md">Riverside &amp; Surrounding Areas</p>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 p-12 lg:p-20">
+<h3 class="font-headline-lg text-headline-lg text-primary mb-8">Free Estimate Request</h3>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-label-md text-on-surface-variant mb-2">Full Name</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-all" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-label-md text-on-surface-variant mb-2">Phone Number</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-all" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-label-md text-on-surface-variant mb-2">Service Needed</label>
+<select class="w-full bg-surface border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-all">
+<option>Lawn Maintenance</option>
+<option>Yard Cleanup</option>
+<option>Hedge Trimming</option>
+<option>Other Service</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-label-md text-on-surface-variant mb-2">Message</label>
+<textarea class="w-full bg-surface border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-all" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-headline-md text-headline-md hover:bg-secondary transition-all shadow-md" type="submit">
+                            Send Request
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-on-primary-fixed text-on-primary dark:text-primary-fixed">
+<div class="w-full py-12 px-margin-desktop flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<div class="font-headline-md text-headline-md font-bold text-on-primary dark:text-primary-fixed mb-2">
+                    Medina's Lawn Care
+                </div>
+<p class="font-body-md text-body-md text-on-primary-container max-w-xs">
+                    Professional lawn care services providing precision and quality to every property we touch.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-12 mb-8 md:mb-0">
+<a class="font-label-md text-label-md text-surface-container-highest dark:text-on-tertiary-container hover:text-secondary-fixed transition-colors focus:outline-none ring-2 ring-transparent focus:ring-secondary-fixed p-1" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-surface-container-highest dark:text-on-tertiary-container hover:text-secondary-fixed transition-colors focus:outline-none ring-2 ring-transparent focus:ring-secondary-fixed p-1" href="#">Terms of Service</a>
+<a class="font-label-md text-label-md text-surface-container-highest dark:text-on-tertiary-container hover:text-secondary-fixed transition-colors focus:outline-none ring-2 ring-transparent focus:ring-secondary-fixed p-1" href="#">Contact Us</a>
+</div>
+<div class="text-center md:text-right">
+<p class="font-body-md text-body-md text-on-primary-container mb-2">
+                    951-254-8897
+                </p>
+<p class="font-label-md text-label-md text-on-primary-container">
+                    © 2024 Medina's Lawn Care. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>
